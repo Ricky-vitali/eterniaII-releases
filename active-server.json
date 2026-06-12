@@ -32,7 +32,7 @@
     "zip_name": "server-pack.zip",
     "manifest_name": "manifest.json",
     "branding_zip_name": "branding.zip",
-    "managed_folders": ["mods", "config", "defaultconfigs", "resourcepacks"],
+    "managed_folders": ["mods"],
     "delete_extra_files": true
   }
 }
